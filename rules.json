@@ -1,0 +1,6 @@
+{
+  "Images": [".png", ".jpg", ".jpeg"],
+  "Documents": [".pdf", ".docx"],
+  "Videos": [".mp4", ".mov"],
+  "Text": [".txt"]
+}

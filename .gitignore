@@ -1,0 +1,9 @@
+# Go build output
+file-organiser.exe
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
